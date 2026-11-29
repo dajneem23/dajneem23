@@ -94,7 +94,7 @@
 
 
 
-- [dajneem23/my-own-tree-dir](https://github.com/dajneem23/my-own-tree-dir) (6 days ago)
+- [dajneem23/my-own-tree-dir](https://github.com/dajneem23/my-own-tree-dir) (1 week ago)
 
 - [dajneem23/my-nvim-config](https://github.com/dajneem23/my-nvim-config) - This is my personal neovim configuration. (1 month ago)
 
@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: Unkernel: Real Linux kernel, compiled to WebAssembly
-URL: https://unkernel.dev
+Title: Attention Kmart shoppers – music played over the store PA
+URL: https://www.attentionshoppers.net/
 Published: today
 
-Title: Google's DeepCrossAttention achieves comparable model quality up to 3x faster
-URL: https://research.google/blog/supercharging-transformer-residual-connections/
+Title: PocketBase has moved off GitHub
+URL: https://github.com/pocketbase/pocketbase/issues/7872
 Published: 1 day ago
 
-Title: The Balatro Timeline
-URL: https://localthunk.com/blog/balatro-timeline-3aarh
-Published: 2 days ago
-
-Title: GPT 6.2 Astra Solves a Historical Mystery
-URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical
-Published: 3 days ago
-
-Title: Credit card skimming scripts using WebRTC found on popular shopping sites
-URL: https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer
+Title: Audible removes download option for purchased audiobooks
+URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks
 Published: 1 day ago
+
+Title: Show HN: I made a tiny live replica of SFO
+URL: https://tinysfo.com/
+Published: 1 day ago
+
+Title: Optimizing Rustc's next trait solver
+URL: https://donsz.nl/blog/optimizing-rustcs-next-trait-solver
+Published: 4 days ago
 
 ```
 <br/>

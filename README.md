@@ -96,7 +96,7 @@
 
 - [dajneem23/my-own-tree-dir](https://github.com/dajneem23/my-own-tree-dir) (1 week ago)
 
-- [dajneem23/my-nvim-config](https://github.com/dajneem23/my-nvim-config) - This is my personal neovim configuration. (1 month ago)
+- [dajneem23/my-nvim-config](https://github.com/dajneem23/my-nvim-config) - This is my personal neovim configuration. (2 months ago)
 
 - [open-flaw/CVE-2026-2005](https://github.com/open-flaw/CVE-2026-2005) (3 months ago)
 
@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: Attention Kmart shoppers – music played over the store PA
-URL: https://www.attentionshoppers.net/
+Title: Sudoku's Hidden Rule
+URL: https://cyrusjavan.com/posts/solving-with-uniqueness/
 Published: today
 
-Title: PocketBase has moved off GitHub
-URL: https://github.com/pocketbase/pocketbase/issues/7872
+Title: Claude and I found a dwarf planet candidate
+URL: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate
 Published: 1 day ago
 
-Title: Audible removes download option for purchased audiobooks
-URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks
+Title: Post-Quantum Encryption Adoption
+URL: https://radar.cloudflare.com/post-quantum
 Published: 1 day ago
 
-Title: Show HN: I made a tiny live replica of SFO
-URL: https://tinysfo.com/
+Title: Anthropic has made a major breakthrough in theoretical cryptanalysis
+URL: https://twitter.com/AndrewCurran_/status/2127127873802911864
 Published: 1 day ago
 
-Title: Optimizing Rustc's next trait solver
-URL: https://donsz.nl/blog/optimizing-rustcs-next-trait-solver
-Published: 4 days ago
+Title: If you want failover to work well, use it often
+URL: https://bencane.com/posts/2026-11-25-failover-often/
+Published: 1 day ago
 
 ```
 <br/>

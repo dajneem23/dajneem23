@@ -199,24 +199,24 @@
 <!-- placehodler -->
 ```
 
-Title: Sudoku's Hidden Rule
-URL: https://cyrusjavan.com/posts/solving-with-uniqueness/
+Title: Squashfs: Fix a lot of AI issues and AI style issues
+URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html
 Published: today
 
-Title: Claude and I found a dwarf planet candidate
-URL: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate
-Published: 1 day ago
+Title: Bob's Company
+URL: https://lucumr.pocoo.org/2026/11/28/bob/
+Published: today
 
-Title: Post-Quantum Encryption Adoption
-URL: https://radar.cloudflare.com/post-quantum
-Published: 1 day ago
+Title: Baggins End
+URL: https://www.bagginsend.net/
+Published: today
 
-Title: Anthropic has made a major breakthrough in theoretical cryptanalysis
-URL: https://twitter.com/AndrewCurran_/status/2127127873802911864
-Published: 1 day ago
+Title: Show HN: A GUI for polishing the text your coding agent writes
+URL: https://draftmux.raine.dev/
+Published: today
 
-Title: If you want failover to work well, use it often
-URL: https://bencane.com/posts/2026-11-25-failover-often/
+Title: Initial Assessment of Anthropic's Findings on Lattice Cryptography
+URL: https://cirg.org/statements/1/
 Published: 1 day ago
 
 ```

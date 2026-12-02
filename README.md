@@ -110,7 +110,7 @@
 - [apache/iggy](https://github.com/apache/iggy/releases/tag/server-0.10.0) - `server-0.10.0` (3 weeks ago)
 - [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/%40ethereumjs/vm%4010.1.3) - `@ethereumjs/vm@10.1.3` (3 months ago)
 - [dajneem23/docker-sbx-templates-deepseek](https://github.com/dajneem23/docker-sbx-templates-deepseek/releases/tag/v1) - `v1` (3 months ago)
-- [dajneem23/deepseek-mac](https://github.com/dajneem23/deepseek-mac/releases/tag/v1.0.0) - `v1.0.0` (6 months ago)
+- [dajneem23/deepseek-mac](https://github.com/dajneem23/deepseek-mac/releases/tag/v1.0.0) - `v1.0.0` (7 months ago)
 
 #### 🌱 My latest projects
 
@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: Squashfs: Fix a lot of AI issues and AI style issues
-URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html
+Title: NSA advises immediate transition to post-quantum cryptography
+URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
 Published: today
 
-Title: Bob's Company
-URL: https://lucumr.pocoo.org/2026/11/28/bob/
+Title: The end of freelance web development
+URL: https://marcarea.com/weblog/2026/11/04/ai-and-me
 Published: today
 
-Title: Baggins End
-URL: https://www.bagginsend.net/
+Title: Subminute CI
+URL: https://engineering.moab.com/posts/subminute-ci/
 Published: today
 
-Title: Show HN: A GUI for polishing the text your coding agent writes
-URL: https://draftmux.raine.dev/
-Published: today
-
-Title: Initial Assessment of Anthropic's Findings on Lattice Cryptography
-URL: https://cirg.org/statements/1/
+Title: Ask HN: Who is hiring? (December 2026)
+URL: https://news.ycombinator.com/item?id=50716606
 Published: 1 day ago
+
+Title: Amber Eye: a Slay the Spire engine approaching top-level play
+URL: https://8e9f.github.io/amber_eye/
+Published: today
 
 ```
 <br/>

@@ -199,24 +199,24 @@
 <!-- placehodler -->
 ```
 
-Title: NSA advises immediate transition to post-quantum cryptography
-URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+Title: Prelude 9B open European model
+URL: https://openeurollm.eu/blog/prelude-announcement
 Published: today
 
-Title: The end of freelance web development
-URL: https://marcarea.com/weblog/2026/11/04/ai-and-me
+Title: NixOS 26.11
+URL: https://nixos.org/blog/announcements/2026/nixos-2611/
 Published: today
 
-Title: Subminute CI
-URL: https://engineering.moab.com/posts/subminute-ci/
+Title: Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090
+URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090
 Published: today
 
-Title: Ask HN: Who is hiring? (December 2026)
-URL: https://news.ycombinator.com/item?id=50716606
-Published: 1 day ago
+Title: How Far Behind Are Open-Weight Models?
+URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html
+Published: today
 
-Title: Amber Eye: a Slay the Spire engine approaching top-level play
-URL: https://8e9f.github.io/amber_eye/
+Title: Rex is now available to everyone
+URL: https://www.superlogical.com/updates/rex-available-to-everyone
 Published: today
 
 ```

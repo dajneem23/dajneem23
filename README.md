@@ -199,24 +199,24 @@
 <!-- placehodler -->
 ```
 
-Title: Prelude 9B open European model
-URL: https://openeurollm.eu/blog/prelude-announcement
+Title: How I almost found the eMudhra d=4 Private Key
+URL: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html
 Published: today
 
-Title: NixOS 26.11
-URL: https://nixos.org/blog/announcements/2026/nixos-2611/
+Title: An OS with no threads: The Actor Model
+URL: https://www.timdbg.com/posts/dbgos-actor-model/
 Published: today
 
-Title: Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090
-URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090
+Title: Keeping HTTPS Connections Safe in Chrome
+URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/
 Published: today
 
-Title: How Far Behind Are Open-Weight Models?
-URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html
+Title: Avoiding embarrassment is getting expensive
+URL: https://tornikeo.com/avoiding-embarrassment/
 Published: today
 
-Title: Rex is now available to everyone
-URL: https://www.superlogical.com/updates/rex-available-to-everyone
+Title: I quit big tech to build with AI
+URL: https://drawsolve.com/blog/building-with-ai
 Published: today
 
 ```

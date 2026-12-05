@@ -107,7 +107,7 @@
 #### 🎉 Recent releases
 
 
-- [apache/iggy](https://github.com/apache/iggy/releases/tag/server-0.10.0) - `server-0.10.0` (3 weeks ago)
+- [apache/iggy](https://github.com/apache/iggy/releases/tag/server-0.10.0) - `server-0.10.0` (4 weeks ago)
 - [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/%40ethereumjs/vm%4010.1.3) - `@ethereumjs/vm@10.1.3` (3 months ago)
 - [dajneem23/docker-sbx-templates-deepseek](https://github.com/dajneem23/docker-sbx-templates-deepseek/releases/tag/v1) - `v1` (3 months ago)
 - [dajneem23/deepseek-mac](https://github.com/dajneem23/deepseek-mac/releases/tag/v1.0.0) - `v1.0.0` (7 months ago)
@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: How I almost found the eMudhra d=4 Private Key
-URL: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html
+Title: My OpenAI Dot made a discovery without me asking
+URL: https://echo.ls/dots-cwc/
 Published: today
 
-Title: An OS with no threads: The Actor Model
-URL: https://www.timdbg.com/posts/dbgos-actor-model/
+Title: OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]
+URL: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
 Published: today
 
-Title: Keeping HTTPS Connections Safe in Chrome
-URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/
+Title: Did AI rediscover a cryptographic attack NSA had known since 2015?
+URL: https://an.dywa.ng/ecc.html
+Published: 1 day ago
+
+Title: Tinybrowser: A browser running directly in the browser
+URL: https://tinybrowser.ericc.ch/
 Published: today
 
-Title: Avoiding embarrassment is getting expensive
-URL: https://tornikeo.com/avoiding-embarrassment/
-Published: today
-
-Title: I quit big tech to build with AI
-URL: https://drawsolve.com/blog/building-with-ai
-Published: today
+Title: How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519
+URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys
+Published: 1 day ago
 
 ```
 <br/>

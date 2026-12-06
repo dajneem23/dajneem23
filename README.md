@@ -94,7 +94,7 @@
 
 
 
-- [dajneem23/my-own-tree-dir](https://github.com/dajneem23/my-own-tree-dir) (1 week ago)
+- [dajneem23/my-own-tree-dir](https://github.com/dajneem23/my-own-tree-dir) (2 weeks ago)
 
 - [dajneem23/my-nvim-config](https://github.com/dajneem23/my-nvim-config) - This is my personal neovim configuration. (2 months ago)
 
@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: My OpenAI Dot made a discovery without me asking
-URL: https://echo.ls/dots-cwc/
-Published: today
+Title: Owls in Towels
+URL: https://owlsintowels.org/
+Published: 2 days ago
 
-Title: OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]
-URL: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
-Published: today
-
-Title: Did AI rediscover a cryptographic attack NSA had known since 2015?
-URL: https://an.dywa.ng/ecc.html
+Title: Joint statement from Anthropic and OpenAI on recent advances in cryptography
+URL: https://www.anthropic.com/news/joint-statement-cryptography
 Published: 1 day ago
 
-Title: Tinybrowser: A browser running directly in the browser
-URL: https://tinybrowser.ericc.ch/
+Title: The bitter lesson for agent memory
+URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
 Published: today
 
-Title: How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519
-URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys
-Published: 1 day ago
+Title: Open Music Theory
+URL: https://viva.pressbooks.pub/openmusictheory/
+Published: today
+
+Title: MAI Transcribe 2.5: The new frontier of speech recognition
+URL: https://microsoft.ai/news/mai-transcribe-2-5/
+Published: today
 
 ```
 <br/>

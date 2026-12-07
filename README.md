@@ -107,7 +107,7 @@
 #### 🎉 Recent releases
 
 
-- [apache/iggy](https://github.com/apache/iggy/releases/tag/server-0.10.0) - `server-0.10.0` (4 weeks ago)
+- [apache/iggy](https://github.com/apache/iggy/releases/tag/server-0.10.0) - `server-0.10.0` (1 month ago)
 - [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/%40ethereumjs/vm%4010.1.3) - `@ethereumjs/vm@10.1.3` (3 months ago)
 - [dajneem23/docker-sbx-templates-deepseek](https://github.com/dajneem23/docker-sbx-templates-deepseek/releases/tag/v1) - `v1` (3 months ago)
 - [dajneem23/deepseek-mac](https://github.com/dajneem23/deepseek-mac/releases/tag/v1.0.0) - `v1.0.0` (7 months ago)
@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: Owls in Towels
-URL: https://owlsintowels.org/
-Published: 2 days ago
+Title: Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>
+URL: https://chetaslua.github.io/pelican-ride/
+Published: today
 
-Title: Joint statement from Anthropic and OpenAI on recent advances in cryptography
-URL: https://www.anthropic.com/news/joint-statement-cryptography
+Title: Anonymous Lean proof of resolution of singularities
+URL: https://www.math.ias.edu/~bhatt/resolutions/index.html
+Published: today
+
+Title: I spent $715 trying to claim the Pangram bounty using the LessWrong corpus
+URL: https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the
+Published: today
+
+Title: Sovereign Agents: The Pathway to Irreversible Loss of Control
+URL: https://www.cnas.org/publications/reports/sovereign-agents
+Published: today
+
+Title: Making open-source models reliable research assistants for mathematicians
+URL: https://hy.tencent.ai/research/hymath?langVersion=en
 Published: 1 day ago
-
-Title: The bitter lesson for agent memory
-URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
-Published: today
-
-Title: Open Music Theory
-URL: https://viva.pressbooks.pub/openmusictheory/
-Published: today
-
-Title: MAI Transcribe 2.5: The new frontier of speech recognition
-URL: https://microsoft.ai/news/mai-transcribe-2-5/
-Published: today
 
 ```
 <br/>

@@ -102,14 +102,14 @@
 
 - [open-flaw/CVE-2026-56848](https://github.com/open-flaw/CVE-2026-56848) (3 months ago)
 
-- [dajneem23/docker-sbx-templates-deepseek](https://github.com/dajneem23/docker-sbx-templates-deepseek) - Docker Sandbox Template to Claude Code with DeepSeek (3 months ago)
+- [dajneem23/docker-sbx-templates-deepseek](https://github.com/dajneem23/docker-sbx-templates-deepseek) - Docker Sandbox Template to Claude Code with DeepSeek (4 months ago)
 
 #### 🎉 Recent releases
 
 
 - [apache/iggy](https://github.com/apache/iggy/releases/tag/server-0.10.0) - `server-0.10.0` (1 month ago)
 - [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/%40ethereumjs/vm%4010.1.3) - `@ethereumjs/vm@10.1.3` (3 months ago)
-- [dajneem23/docker-sbx-templates-deepseek](https://github.com/dajneem23/docker-sbx-templates-deepseek/releases/tag/v1) - `v1` (3 months ago)
+- [dajneem23/docker-sbx-templates-deepseek](https://github.com/dajneem23/docker-sbx-templates-deepseek/releases/tag/v1) - `v1` (4 months ago)
 - [dajneem23/deepseek-mac](https://github.com/dajneem23/deepseek-mac/releases/tag/v1.0.0) - `v1.0.0` (7 months ago)
 
 #### 🌱 My latest projects
@@ -199,24 +199,24 @@
 <!-- placehodler -->
 ```
 
-Title: Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>
-URL: https://chetaslua.github.io/pelican-ride/
+Title: Unprivileged users can hijack TCP ports on Linux kernels since 4.11
+URL: https://www.openwall.com/lists/oss-security/2026/12/07/3
+Published: 1 day ago
+
+Title: Thank You HN: Six Years of Mathematics
+URL: https://news.ycombinator.com/item?id=50798828
+Published: 1 day ago
+
+Title: Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'
+URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/
 Published: today
 
-Title: Anonymous Lean proof of resolution of singularities
-URL: https://www.math.ias.edu/~bhatt/resolutions/index.html
+Title: Finding a zero-day RCE in Zoom's custom video codec
+URL: https://mrbruh.com/zoom/
 Published: today
 
-Title: I spent $715 trying to claim the Pangram bounty using the LessWrong corpus
-URL: https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the
-Published: today
-
-Title: Sovereign Agents: The Pathway to Irreversible Loss of Control
-URL: https://www.cnas.org/publications/reports/sovereign-agents
-Published: today
-
-Title: Making open-source models reliable research assistants for mathematicians
-URL: https://hy.tencent.ai/research/hymath?langVersion=en
+Title: Ask HN: Is learning a waste of time?
+URL: https://news.ycombinator.com/item?id=50797973
 Published: 1 day ago
 
 ```

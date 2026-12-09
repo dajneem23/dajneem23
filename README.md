@@ -199,24 +199,24 @@
 <!-- placehodler -->
 ```
 
-Title: Unprivileged users can hijack TCP ports on Linux kernels since 4.11
-URL: https://www.openwall.com/lists/oss-security/2026/12/07/3
-Published: 1 day ago
-
-Title: Thank You HN: Six Years of Mathematics
-URL: https://news.ycombinator.com/item?id=50798828
-Published: 1 day ago
-
-Title: Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'
-URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/
+Title: Anneal – Formal verification for Rust programs in Lean 4
+URL: https://github.com/google/anneal
 Published: today
 
-Title: Finding a zero-day RCE in Zoom's custom video codec
-URL: https://mrbruh.com/zoom/
+Title: The Intel 8087 chip: logarithm algorithms
+URL: http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html
 Published: today
 
-Title: Ask HN: Is learning a waste of time?
-URL: https://news.ycombinator.com/item?id=50797973
+Title: Nano Banana 3
+URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+Published: 1 day ago
+
+Title: Kodak Revives Microfilm for Long-Term Records Preservation
+URL: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/
+Published: today
+
+Title: Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad
+URL: https://web.eecs.umich.edu/~paulgrub/essay.html
 Published: 1 day ago
 
 ```

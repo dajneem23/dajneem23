@@ -199,24 +199,24 @@
 <!-- placehodler -->
 ```
 
-Title: Anneal – Formal verification for Rust programs in Lean 4
-URL: https://github.com/google/anneal
+Title: Danish nonprofit Facebook alternative passed its two-year user goal in two days
+URL: https://maccus.fr/en/theta-danish-social-network/
 Published: today
 
-Title: The Intel 8087 chip: logarithm algorithms
-URL: http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html
+Title: Cloudflare's forced withdrawal of 1.1.1.1 from Belgium
+URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/
 Published: today
 
-Title: Nano Banana 3
-URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
-Published: 1 day ago
-
-Title: Kodak Revives Microfilm for Long-Term Records Preservation
-URL: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/
+Title: Run iOS 27 as an App on Android
+URL: https://github.com/tiann/iDroid
 Published: today
 
-Title: Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad
-URL: https://web.eecs.umich.edu/~paulgrub/essay.html
+Title: Apple tests locking iPhone apps over missed device payments
+URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/
+Published: today
+
+Title: The internet needs new locks. Don't let NSA pick them
+URL: https://soghoian.net/blog/internet-needs-new-locks/
 Published: 1 day ago
 
 ```

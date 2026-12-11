@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: Danish nonprofit Facebook alternative passed its two-year user goal in two days
-URL: https://maccus.fr/en/theta-danish-social-network/
+Title: Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at 81
+URL: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/
 Published: today
 
-Title: Cloudflare's forced withdrawal of 1.1.1.1 from Belgium
-URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/
+Title: Is your son an open source AI hacker?
+URL: https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html
 Published: today
 
-Title: Run iOS 27 as an App on Android
-URL: https://github.com/tiann/iDroid
-Published: today
-
-Title: Apple tests locking iPhone apps over missed device payments
-URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/
-Published: today
-
-Title: The internet needs new locks. Don't let NSA pick them
-URL: https://soghoian.net/blog/internet-needs-new-locks/
+Title: DeepSeek weighs $250B IPO, filing by February
+URL: https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/
 Published: 1 day ago
+
+Title: Compromising Global Passport, Visa and Immigration Systems
+URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/
+Published: today
+
+Title: The Tragedy of Emmanuel Macron
+URL: https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/
+Published: today
 
 ```
 <br/>

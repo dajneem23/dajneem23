@@ -199,24 +199,24 @@
 <!-- placehodler -->
 ```
 
-Title: Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at 81
-URL: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/
+Title: Search smuggling: AI rigs its research to prove its point
+URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/
 Published: today
 
-Title: Is your son an open source AI hacker?
-URL: https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html
-Published: today
-
-Title: DeepSeek weighs $250B IPO, filing by February
-URL: https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/
+Title: GPT-6.3 Astra
+URL: https://openai.com/index/introducing-gpt-6-3-astra/
 Published: 1 day ago
 
-Title: Compromising Global Passport, Visa and Immigration Systems
-URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/
+Title: Notes on the TRACE Act
+URL: https://neilmacintyre.com/posts/trace-act/
 Published: today
 
-Title: The Tragedy of Emmanuel Macron
-URL: https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/
+Title: Show HN: Building a Peer to Peer "Internet"
+URL: https://github.com/plainprince/pwb
+Published: today
+
+Title: Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent
+URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups
 Published: today
 
 ```

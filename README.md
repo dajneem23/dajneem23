@@ -94,7 +94,7 @@
 
 
 
-- [dajneem23/my-own-tree-dir](https://github.com/dajneem23/my-own-tree-dir) (2 weeks ago)
+- [dajneem23/my-own-tree-dir](https://github.com/dajneem23/my-own-tree-dir) (3 weeks ago)
 
 - [dajneem23/my-nvim-config](https://github.com/dajneem23/my-nvim-config) - This is my personal neovim configuration. (2 months ago)
 
@@ -199,24 +199,24 @@
 <!-- placehodler -->
 ```
 
-Title: Search smuggling: AI rigs its research to prove its point
-URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/
+Title: Memory safe C and C++, checked at compile time
+URL: https://safe-c-project.github.io/
 Published: today
 
-Title: GPT-6.3 Astra
-URL: https://openai.com/index/introducing-gpt-6-3-astra/
+Title: Ask HN: What are you optimistic about?
+URL: https://news.ycombinator.com/item?id=50872798
+Published: today
+
+Title: I found re-used images in Alzheimer's papers
+URL: https://science.caseyhandmer.com/alzheimers/
 Published: 1 day ago
 
-Title: Notes on the TRACE Act
-URL: https://neilmacintyre.com/posts/trace-act/
-Published: today
+Title: The extended Riemann hypothesis
+URL: https://math.mit.edu/~drew/erh/
+Published: 1 day ago
 
-Title: Show HN: Building a Peer to Peer "Internet"
-URL: https://github.com/plainprince/pwb
-Published: today
-
-Title: Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent
-URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups
+Title: Ace Music V1 Flash: Local open weight text to song
+URL: https://github.com/ACE-Music/ACE-Music-V1-Flash
 Published: today
 
 ```

@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: Memory safe C and C++, checked at compile time
-URL: https://safe-c-project.github.io/
-Published: today
-
-Title: Ask HN: What are you optimistic about?
-URL: https://news.ycombinator.com/item?id=50872798
-Published: today
-
-Title: I found re-used images in Alzheimer's papers
-URL: https://science.caseyhandmer.com/alzheimers/
+Title: I’m leaving Canonical and planning to support open source software in Namibia
+URL: https://vurt.org/articles/leaving-canonical/
 Published: 1 day ago
 
-Title: The extended Riemann hypothesis
-URL: https://math.mit.edu/~drew/erh/
+Title: Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release
+URL: https://gravitylinux.org/blog/m4-release/
 Published: 1 day ago
 
-Title: Ace Music V1 Flash: Local open weight text to song
-URL: https://github.com/ACE-Music/ACE-Music-V1-Flash
-Published: today
+Title: Loading the Dice in SQLite
+URL: https://philipotoole.com/loading-the-dice-in-sqlite/
+Published: 3 days ago
+
+Title: Ask HN: What are you working on? (December 2026)
+URL: https://news.ycombinator.com/item?id=50880426
+Published: 1 day ago
+
+Title: The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth
+URL: https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth
+Published: 4 days ago
 
 ```
 <br/>

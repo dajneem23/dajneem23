@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: I’m leaving Canonical and planning to support open source software in Namibia
-URL: https://vurt.org/articles/leaving-canonical/
-Published: 1 day ago
+Title: Researcher releases iOS zero-day after no response from Apple
+URL: https://github.com/lostfnm/hotd0g
+Published: today
 
-Title: Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release
-URL: https://gravitylinux.org/blog/m4-release/
-Published: 1 day ago
+Title: Principles of Loop Engineering
+URL: https://jonathannen.com/principles-of-loop-engineering/
+Published: today
 
-Title: Loading the Dice in SQLite
-URL: https://philipotoole.com/loading-the-dice-in-sqlite/
-Published: 3 days ago
+Title: Ask HN: How do I stop getting dumber
+URL: https://news.ycombinator.com/item?id=50906074
+Published: today
 
-Title: Ask HN: What are you working on? (December 2026)
-URL: https://news.ycombinator.com/item?id=50880426
-Published: 1 day ago
+Title: ChatGPT: Chat, Work and Codex now share usage limits
+URL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+Published: today
 
-Title: The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth
-URL: https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth
-Published: 4 days ago
+Title: Perplexity: The Browser in the Agent API
+URL: https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api
+Published: today
 
 ```
 <br/>

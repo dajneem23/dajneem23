@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
+Title: Fiat EV for €9990
+URL: https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore
+Published: today
+
+Title: Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]
+URL: https://www.youtube.com/watch?v=1Lka-hNXP74
+Published: today
+
 Title: Researcher releases iOS zero-day after no response from Apple
 URL: https://github.com/lostfnm/hotd0g
+Published: 1 day ago
+
+Title: AI attack tools are making margin calls on tech debt
+URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/
 Published: today
 
-Title: Principles of Loop Engineering
-URL: https://jonathannen.com/principles-of-loop-engineering/
-Published: today
-
-Title: Ask HN: How do I stop getting dumber
-URL: https://news.ycombinator.com/item?id=50906074
-Published: today
-
-Title: ChatGPT: Chat, Work and Codex now share usage limits
-URL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
-Published: today
-
-Title: Perplexity: The Browser in the Agent API
-URL: https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api
-Published: today
+Title: OpenPilot 1.0
+URL: https://blog.comma.ai/openpilot1.0/
+Published: 1 day ago
 
 ```
 <br/>

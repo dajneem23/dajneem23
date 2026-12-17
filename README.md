@@ -100,7 +100,7 @@
 
 - [open-flaw/CVE-2026-2005](https://github.com/open-flaw/CVE-2026-2005) (3 months ago)
 
-- [open-flaw/CVE-2026-56848](https://github.com/open-flaw/CVE-2026-56848) (3 months ago)
+- [open-flaw/CVE-2026-56848](https://github.com/open-flaw/CVE-2026-56848) (4 months ago)
 
 - [dajneem23/docker-sbx-templates-deepseek](https://github.com/dajneem23/docker-sbx-templates-deepseek) - Docker Sandbox Template to Claude Code with DeepSeek (4 months ago)
 
@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: Fiat EV for €9990
-URL: https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore
-Published: today
-
-Title: Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]
-URL: https://www.youtube.com/watch?v=1Lka-hNXP74
-Published: today
-
-Title: Researcher releases iOS zero-day after no response from Apple
-URL: https://github.com/lostfnm/hotd0g
+Title: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving
+URL: https://news.ycombinator.com/item?id=50927980
 Published: 1 day ago
 
-Title: AI attack tools are making margin calls on tech debt
-URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/
+Title: The end of Anna's Archive
+URL: https://annas-archive.gl/
+Published: 1 day ago
+
+Title: Own Your Phone
+URL: https://www.ownyourphone.org/
+Published: 1 day ago
+
+Title: Linux privilege escalation on every kernel from v4.20
+URL: https://seclists.org/oss-sec/2026/q4/1214
 Published: today
 
-Title: OpenPilot 1.0
-URL: https://blog.comma.ai/openpilot1.0/
-Published: 1 day ago
+Title: PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'
+URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x
+Published: today
 
 ```
 <br/>

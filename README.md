@@ -107,8 +107,8 @@
 #### 🎉 Recent releases
 
 
+- [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/v10.2.0) - `v10.2.0` (1 day ago)
 - [apache/iggy](https://github.com/apache/iggy/releases/tag/server-0.10.0) - `server-0.10.0` (1 month ago)
-- [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/%40ethereumjs/vm%4010.1.3) - `@ethereumjs/vm@10.1.3` (3 months ago)
 - [dajneem23/docker-sbx-templates-deepseek](https://github.com/dajneem23/docker-sbx-templates-deepseek/releases/tag/v1) - `v1` (4 months ago)
 - [dajneem23/deepseek-mac](https://github.com/dajneem23/deepseek-mac/releases/tag/v1.0.0) - `v1.0.0` (7 months ago)
 
@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving
-URL: https://news.ycombinator.com/item?id=50927980
+Title: Mistral 5 Nano and Flash
+URL: https://mistral.ai/news/mistral-5/
 Published: 1 day ago
 
-Title: The end of Anna's Archive
-URL: https://annas-archive.gl/
+Title: Bill C-22's passage is a generational mistake
+URL: https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake
 Published: 1 day ago
 
-Title: Own Your Phone
-URL: https://www.ownyourphone.org/
+Title: Keycloak authentication bypass/account takeover vulnerability
+URL: https://nvd.nist.gov/vuln/detail/cve-2026-127227
 Published: 1 day ago
 
-Title: Linux privilege escalation on every kernel from v4.20
-URL: https://seclists.org/oss-sec/2026/q4/1214
+Title: Mathocalypse Tracker
+URL: https://defensesindepth.bio/mathocalypse-tracker/
 Published: today
 
-Title: PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'
-URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x
-Published: today
+Title: Gmail "Send as" for third-party accounts is staying
+URL: https://support.google.com/mail/answer/17101213?hl=en
+Published: 1 day ago
 
 ```
 <br/>

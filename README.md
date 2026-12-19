@@ -98,7 +98,7 @@
 
 - [dajneem23/my-nvim-config](https://github.com/dajneem23/my-nvim-config) - This is my personal neovim configuration. (2 months ago)
 
-- [open-flaw/CVE-2026-2005](https://github.com/open-flaw/CVE-2026-2005) (3 months ago)
+- [open-flaw/CVE-2026-2005](https://github.com/open-flaw/CVE-2026-2005) (4 months ago)
 
 - [open-flaw/CVE-2026-56848](https://github.com/open-flaw/CVE-2026-56848) (4 months ago)
 
@@ -107,7 +107,7 @@
 #### 🎉 Recent releases
 
 
-- [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/v10.2.0) - `v10.2.0` (1 day ago)
+- [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/v10.2.0) - `v10.2.0` (2 days ago)
 - [apache/iggy](https://github.com/apache/iggy/releases/tag/server-0.10.0) - `server-0.10.0` (1 month ago)
 - [dajneem23/docker-sbx-templates-deepseek](https://github.com/dajneem23/docker-sbx-templates-deepseek/releases/tag/v1) - `v1` (4 months ago)
 - [dajneem23/deepseek-mac](https://github.com/dajneem23/deepseek-mac/releases/tag/v1.0.0) - `v1.0.0` (7 months ago)
@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: Mistral 5 Nano and Flash
-URL: https://mistral.ai/news/mistral-5/
+Title: Three bugs in Anthropic's verified Rattle parser
+URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/
 Published: 1 day ago
 
-Title: Bill C-22's passage is a generational mistake
-URL: https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake
+Title: Anna's Archive Torrent Swarm Triage
+URL: https://project-elyx.github.io/ATor/
 Published: 1 day ago
 
-Title: Keycloak authentication bypass/account takeover vulnerability
-URL: https://nvd.nist.gov/vuln/detail/cve-2026-127227
+Title: Muse Glimmer 1.5
+URL: https://dev.meta.ai/models/muse-glimmer
 Published: 1 day ago
 
-Title: Mathocalypse Tracker
-URL: https://defensesindepth.bio/mathocalypse-tracker/
+Title: Muse Video 2
+URL: https://dev.meta.ai/models/muse-video
 Published: today
 
-Title: Gmail "Send as" for third-party accounts is staying
-URL: https://support.google.com/mail/answer/17101213?hl=en
-Published: 1 day ago
+Title: Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook
+URL: https://weirdware.io/aurora/cyberpunk-performance.html
+Published: today
 
 ```
 <br/>

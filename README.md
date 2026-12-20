@@ -94,7 +94,7 @@
 
 
 
-- [dajneem23/my-own-tree-dir](https://github.com/dajneem23/my-own-tree-dir) (3 weeks ago)
+- [dajneem23/my-own-tree-dir](https://github.com/dajneem23/my-own-tree-dir) (4 weeks ago)
 
 - [dajneem23/my-nvim-config](https://github.com/dajneem23/my-nvim-config) - This is my personal neovim configuration. (2 months ago)
 
@@ -107,7 +107,7 @@
 #### 🎉 Recent releases
 
 
-- [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/v10.2.0) - `v10.2.0` (2 days ago)
+- [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/v10.2.0) - `v10.2.0` (3 days ago)
 - [apache/iggy](https://github.com/apache/iggy/releases/tag/server-0.10.0) - `server-0.10.0` (1 month ago)
 - [dajneem23/docker-sbx-templates-deepseek](https://github.com/dajneem23/docker-sbx-templates-deepseek/releases/tag/v1) - `v1` (4 months ago)
 - [dajneem23/deepseek-mac](https://github.com/dajneem23/deepseek-mac/releases/tag/v1.0.0) - `v1.0.0` (7 months ago)
@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: Three bugs in Anthropic's verified Rattle parser
-URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/
+Title: Don't pay Claude API rates
+URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
 Published: 1 day ago
 
-Title: Anna's Archive Torrent Swarm Triage
-URL: https://project-elyx.github.io/ATor/
-Published: 1 day ago
-
-Title: Muse Glimmer 1.5
-URL: https://dev.meta.ai/models/muse-glimmer
-Published: 1 day ago
-
-Title: Muse Video 2
-URL: https://dev.meta.ai/models/muse-video
+Title: Claudnt: A chatbot that refuses every request
+URL: https://www.daniellitt.com/research-preview/
 Published: today
 
-Title: Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook
-URL: https://weirdware.io/aurora/cyberpunk-performance.html
+Title: Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code
+URL: https://news.ycombinator.com/item?id=50968353
+Published: 1 day ago
+
+Title: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q
+URL: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture
 Published: today
+
+Title: Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs
+URL: https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133
+Published: 2 days ago
 
 ```
 <br/>

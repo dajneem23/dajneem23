@@ -107,7 +107,7 @@
 #### 🎉 Recent releases
 
 
-- [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/v10.2.0) - `v10.2.0` (3 days ago)
+- [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/v10.2.0) - `v10.2.0` (4 days ago)
 - [apache/iggy](https://github.com/apache/iggy/releases/tag/server-0.10.0) - `server-0.10.0` (1 month ago)
 - [dajneem23/docker-sbx-templates-deepseek](https://github.com/dajneem23/docker-sbx-templates-deepseek/releases/tag/v1) - `v1` (4 months ago)
 - [dajneem23/deepseek-mac](https://github.com/dajneem23/deepseek-mac/releases/tag/v1.0.0) - `v1.0.0` (7 months ago)
@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: Don't pay Claude API rates
-URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
+Title: Goodbye, Anthropic
+URL: https://verne.sh/goodbye-anthropic/
 Published: 1 day ago
 
-Title: Claudnt: A chatbot that refuses every request
-URL: https://www.daniellitt.com/research-preview/
+Title: Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography
+URL: https://danclark.org/blog/anthropic-verified-ai-guardrails
 Published: today
 
-Title: Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code
-URL: https://news.ycombinator.com/item?id=50968353
+Title: I got a live feed of everyone's Gemini chat titles
+URL: https://paul.koeck.dev/writeups/gemini-chat-titles
 Published: 1 day ago
 
-Title: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q
-URL: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture
+Title: Japan's smartphone act at one year: app fees fall, 4% switched browser or search
+URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens
 Published: today
 
-Title: Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs
-URL: https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133
-Published: 2 days ago
+Title: Mistral 5 Architecture Notes
+URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html
+Published: 3 days ago
 
 ```
 <br/>

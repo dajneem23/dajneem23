@@ -94,7 +94,7 @@
 
 
 
-- [dajneem23/my-own-tree-dir](https://github.com/dajneem23/my-own-tree-dir) (4 weeks ago)
+- [dajneem23/my-own-tree-dir](https://github.com/dajneem23/my-own-tree-dir) (1 month ago)
 
 - [dajneem23/my-nvim-config](https://github.com/dajneem23/my-nvim-config) - This is my personal neovim configuration. (2 months ago)
 
@@ -107,7 +107,7 @@
 #### 🎉 Recent releases
 
 
-- [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/v10.2.0) - `v10.2.0` (4 days ago)
+- [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/v10.2.0) - `v10.2.0` (5 days ago)
 - [apache/iggy](https://github.com/apache/iggy/releases/tag/server-0.10.0) - `server-0.10.0` (1 month ago)
 - [dajneem23/docker-sbx-templates-deepseek](https://github.com/dajneem23/docker-sbx-templates-deepseek/releases/tag/v1) - `v1` (4 months ago)
 - [dajneem23/deepseek-mac](https://github.com/dajneem23/deepseek-mac/releases/tag/v1.0.0) - `v1.0.0` (7 months ago)
@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: Goodbye, Anthropic
-URL: https://verne.sh/goodbye-anthropic/
+Title: "I can't give you that tokenizer"
+URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1
 Published: 1 day ago
 
-Title: Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography
-URL: https://danclark.org/blog/anthropic-verified-ai-guardrails
+Title: Kimi K3.2 Flash
+URL: https://www.kimi.ai/blog/kimi-k3-2-flash
 Published: today
 
-Title: I got a live feed of everyone's Gemini chat titles
-URL: https://paul.koeck.dev/writeups/gemini-chat-titles
+Title: DeepSeek prices may be causing Anthropic to influence government regulations
+URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/
+Published: today
+
+Title: Sitting Congress members have ties to Anthropic
+URL: https://kevinnbass.github.io/anthropic-network-money-congress/
+Published: today
+
+Title: Opus 5.6 and Sonnet 5.6
+URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
 Published: 1 day ago
-
-Title: Japan's smartphone act at one year: app fees fall, 4% switched browser or search
-URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens
-Published: today
-
-Title: Mistral 5 Architecture Notes
-URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html
-Published: 3 days ago
 
 ```
 <br/>

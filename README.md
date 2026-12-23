@@ -107,7 +107,7 @@
 #### 🎉 Recent releases
 
 
-- [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/v10.2.0) - `v10.2.0` (5 days ago)
+- [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/v10.2.0) - `v10.2.0` (6 days ago)
 - [apache/iggy](https://github.com/apache/iggy/releases/tag/server-0.10.0) - `server-0.10.0` (1 month ago)
 - [dajneem23/docker-sbx-templates-deepseek](https://github.com/dajneem23/docker-sbx-templates-deepseek/releases/tag/v1) - `v1` (4 months ago)
 - [dajneem23/deepseek-mac](https://github.com/dajneem23/deepseek-mac/releases/tag/v1.0.0) - `v1.0.0` (7 months ago)
@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: "I can't give you that tokenizer"
-URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1
+Title: Starship Caught
+URL: https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt
 Published: 1 day ago
 
-Title: Kimi K3.2 Flash
-URL: https://www.kimi.ai/blog/kimi-k3-2-flash
-Published: today
-
-Title: DeepSeek prices may be causing Anthropic to influence government regulations
-URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/
-Published: today
-
-Title: Sitting Congress members have ties to Anthropic
-URL: https://kevinnbass.github.io/anthropic-network-money-congress/
-Published: today
-
-Title: Opus 5.6 and Sonnet 5.6
-URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+Title: Tell HN: Upvote interesting stories on /newest
+URL: https://news.ycombinator.com/item?id=51008888
 Published: 1 day ago
+
+Title: Mistral Discovery: Frontier AI in the hands of scientists
+URL: https://mistral.ai/news/mistral-discovery/
+Published: 1 day ago
+
+Title: OpenRouter Introduces "Verified ZDR"
+URL: https://openrouter.ai/blog/announcements/verified-zdr/
+Published: 1 day ago
+
+Title: Cloudflare's Responsible AI page stops saying they don't train LLMs on your data
+URL: https://news.ycombinator.com/item?id=51016411
+Published: today
 
 ```
 <br/>

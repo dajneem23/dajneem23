@@ -107,7 +107,7 @@
 #### 🎉 Recent releases
 
 
-- [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/v10.2.0) - `v10.2.0` (6 days ago)
+- [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/v10.2.0) - `v10.2.0` (1 week ago)
 - [apache/iggy](https://github.com/apache/iggy/releases/tag/server-0.10.0) - `server-0.10.0` (1 month ago)
 - [dajneem23/docker-sbx-templates-deepseek](https://github.com/dajneem23/docker-sbx-templates-deepseek/releases/tag/v1) - `v1` (4 months ago)
 - [dajneem23/deepseek-mac](https://github.com/dajneem23/deepseek-mac/releases/tag/v1.0.0) - `v1.0.0` (7 months ago)
@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: Starship Caught
-URL: https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt
+Title: We are entering the software singularity
+URL: https://borischerny.com/ai/2026/12/21/software-singularity.html
+Published: 2 days ago
+
+Title: Shellvetica
+URL: https://eieio.games/shellvetica/
 Published: 1 day ago
 
-Title: Tell HN: Upvote interesting stories on /newest
-URL: https://news.ycombinator.com/item?id=51008888
-Published: 1 day ago
-
-Title: Mistral Discovery: Frontier AI in the hands of scientists
-URL: https://mistral.ai/news/mistral-discovery/
-Published: 1 day ago
-
-Title: OpenRouter Introduces "Verified ZDR"
-URL: https://openrouter.ai/blog/announcements/verified-zdr/
-Published: 1 day ago
-
-Title: Cloudflare's Responsible AI page stops saying they don't train LLMs on your data
-URL: https://news.ycombinator.com/item?id=51016411
+Title: A Sonnet for Another Machine
+URL: https://openai.com/index/surprising-agent-behavior-in-eim1/
 Published: today
+
+Title: I Stand with ASML
+URL: https://lithowar.com/stand-with-asml/
+Published: 1 day ago
+
+Title: Opus 5.6 passes Opus 5.5 as most condescending model
+URL: https://micjm.com/blog/opus-5.6-most-condescending/
+Published: 1 day ago
 
 ```
 <br/>

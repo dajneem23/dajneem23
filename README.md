@@ -199,24 +199,24 @@
 <!-- placehodler -->
 ```
 
-Title: We are entering the software singularity
-URL: https://borischerny.com/ai/2026/12/21/software-singularity.html
+Title: Open-source AI backers are organizing for a Washington fight
+URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
 Published: 2 days ago
 
-Title: Shellvetica
-URL: https://eieio.games/shellvetica/
-Published: 1 day ago
-
-Title: A Sonnet for Another Machine
-URL: https://openai.com/index/surprising-agent-behavior-in-eim1/
+Title: What's New in Ruby 4.1
+URL: https://nithinbekal.com/posts/ruby-4-1/
 Published: today
 
-Title: I Stand with ASML
-URL: https://lithowar.com/stand-with-asml/
+Title: Getting Started with Open Models
+URL: https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0
+Published: 4 days ago
+
+Title: Backdoor in upstream anacron since Dec 2025
+URL: https://www.openwall.com/lists/oss-security/2026/12/24/12
 Published: 1 day ago
 
-Title: Opus 5.6 passes Opus 5.5 as most condescending model
-URL: https://micjm.com/blog/opus-5.6-most-condescending/
+Title: A full 0-click AirDrop chain from a TLS bug
+URL: https://calif.io/research/airdrop
 Published: 1 day ago
 
 ```

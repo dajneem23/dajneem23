@@ -199,24 +199,24 @@
 <!-- placehodler -->
 ```
 
-Title: Open-source AI backers are organizing for a Washington fight
-URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
-Published: 2 days ago
-
-Title: What's New in Ruby 4.1
-URL: https://nithinbekal.com/posts/ruby-4-1/
-Published: today
-
-Title: Getting Started with Open Models
-URL: https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0
-Published: 4 days ago
-
-Title: Backdoor in upstream anacron since Dec 2025
-URL: https://www.openwall.com/lists/oss-security/2026/12/24/12
+Title: Freenet 1.0
+URL: https://freenet.org/about/news/freenet-1-0/
 Published: 1 day ago
 
-Title: A full 0-click AirDrop chain from a TLS bug
-URL: https://calif.io/research/airdrop
+Title: Ask HN: What fiction books have you been reading in 2026?
+URL: https://news.ycombinator.com/item?id=51053147
+Published: 1 day ago
+
+Title: Evil Attractor States in LLMs
+URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms
+Published: 1 day ago
+
+Title: Inference Cooperative
+URL: https://docs.inference.coop/
+Published: 1 day ago
+
+Title: 150 Years of the Telephone
+URL: https://spectrum.ieee.org/ieee-150-years-telephone
 Published: 1 day ago
 
 ```

@@ -199,24 +199,24 @@
 <!-- placehodler -->
 ```
 
-Title: Freenet 1.0
-URL: https://freenet.org/about/news/freenet-1-0/
+Title: Frontier AI arrives in laptop-sized open models approximately 11 months later
+URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap
 Published: 1 day ago
 
-Title: Ask HN: What fiction books have you been reading in 2026?
-URL: https://news.ycombinator.com/item?id=51053147
+Title: Is buffer overflow detection already clean in Qwen3-32B?
+URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b
 Published: 1 day ago
 
-Title: Evil Attractor States in LLMs
-URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms
+Title: Tell HN: Everyone is building something and no one is using anything
+URL: https://news.ycombinator.com/item?id=51061881
 Published: 1 day ago
 
-Title: Inference Cooperative
-URL: https://docs.inference.coop/
+Title: UK Pirate Radio – Archive of British pirate radio stations
+URL: https://ukpirateradio.co.uk/
 Published: 1 day ago
 
-Title: 150 Years of the Telephone
-URL: https://spectrum.ieee.org/ieee-150-years-telephone
+Title: Pill designed to remove radioactive metals well tolerated in first human trial
+URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial
 Published: 1 day ago
 
 ```

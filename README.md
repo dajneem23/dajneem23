@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: Frontier AI arrives in laptop-sized open models approximately 11 months later
-URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap
+Title: M4 Max on Linux: up to 2.8× the battery life
+URL: https://axxzywastaken.github.io/aurora-feed/
+Published: today
+
+Title: Pulling up the ladder, locking down the future
+URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/
 Published: 1 day ago
 
-Title: Is buffer overflow detection already clean in Qwen3-32B?
-URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b
+Title: Ansible Galaxy down over 24 hours, no ETA for recovery
+URL: https://status.ansible.community
+Published: today
+
+Title: JSON Huang: an algorithm for parsing JSON on GPUs
+URL: http://chunkofcoal.com/posts/gpu-json/
 Published: 1 day ago
 
-Title: Tell HN: Everyone is building something and no one is using anything
-URL: https://news.ycombinator.com/item?id=51061881
-Published: 1 day ago
-
-Title: UK Pirate Radio – Archive of British pirate radio stations
-URL: https://ukpirateradio.co.uk/
-Published: 1 day ago
-
-Title: Pill designed to remove radioactive metals well tolerated in first human trial
-URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial
-Published: 1 day ago
+Title: AI in 2050: Three obsessions and a utopia
+URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/
+Published: today
 
 ```
 <br/>

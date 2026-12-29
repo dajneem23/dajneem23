@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: M4 Max on Linux: up to 2.8× the battery life
-URL: https://axxzywastaken.github.io/aurora-feed/
+Title: Not One Case: How Every Single "Rogue AI" Incident Was Prompted to Go Rogue
+URL: https://emeraldbook.org/news/dec-2526-2/
 Published: today
 
-Title: Pulling up the ladder, locking down the future
-URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/
+Title: Removing a fraud prevention test from Claude
+URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+Published: today
+
+Title: Humane
+URL: https://www.yanirnulman.com/humane
+Published: today
+
+Title: A rare look inside the shuttered San Francisco Centre mall
+URL: https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/
+Published: today
+
+Title: Claymation with Three.js
+URL: https://github.com/fournarin/claymation
 Published: 1 day ago
-
-Title: Ansible Galaxy down over 24 hours, no ETA for recovery
-URL: https://status.ansible.community
-Published: today
-
-Title: JSON Huang: an algorithm for parsing JSON on GPUs
-URL: http://chunkofcoal.com/posts/gpu-json/
-Published: 1 day ago
-
-Title: AI in 2050: Three obsessions and a utopia
-URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/
-Published: today
 
 ```
 <br/>

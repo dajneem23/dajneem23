@@ -96,7 +96,7 @@
 
 - [dajneem23/my-own-tree-dir](https://github.com/dajneem23/my-own-tree-dir) (1 month ago)
 
-- [dajneem23/my-nvim-config](https://github.com/dajneem23/my-nvim-config) - This is my personal neovim configuration. (2 months ago)
+- [dajneem23/my-nvim-config](https://github.com/dajneem23/my-nvim-config) - This is my personal neovim configuration. (3 months ago)
 
 - [open-flaw/CVE-2026-2005](https://github.com/open-flaw/CVE-2026-2005) (4 months ago)
 
@@ -199,24 +199,24 @@
 <!-- placehodler -->
 ```
 
-Title: Not One Case: How Every Single "Rogue AI" Incident Was Prompted to Go Rogue
-URL: https://emeraldbook.org/news/dec-2526-2/
-Published: today
+Title: A 26-year-old glibc bug that gives you root without a password
+URL: https://wakefield.co/research/glibc-local-privilege-escalation
+Published: 1 day ago
 
-Title: Removing a fraud prevention test from Claude
-URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
-Published: today
+Title: Ask HN: Best short but information dense books?
+URL: https://news.ycombinator.com/item?id=51109767
+Published: 1 day ago
 
-Title: Humane
-URL: https://www.yanirnulman.com/humane
-Published: today
+Title: Happy 17th Birthday to Krebsonsecurity.com
+URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/
+Published: 1 day ago
 
-Title: A rare look inside the shuttered San Francisco Centre mall
-URL: https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/
-Published: today
+Title: Unauthorized exfiltration from a testing environment
+URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+Published: 1 day ago
 
-Title: Claymation with Three.js
-URL: https://github.com/fournarin/claymation
+Title: Japan engineer behind QR code drew inspiration from Go board games with father
+URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c
 Published: 1 day ago
 
 ```

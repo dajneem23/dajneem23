@@ -107,7 +107,7 @@
 #### 🎉 Recent releases
 
 
-- [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/v10.2.0) - `v10.2.0` (1 week ago)
+- [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/v10.2.0) - `v10.2.0` (2 weeks ago)
 - [apache/iggy](https://github.com/apache/iggy/releases/tag/server-0.10.0) - `server-0.10.0` (1 month ago)
 - [dajneem23/docker-sbx-templates-deepseek](https://github.com/dajneem23/docker-sbx-templates-deepseek/releases/tag/v1) - `v1` (4 months ago)
 - [dajneem23/deepseek-mac](https://github.com/dajneem23/deepseek-mac/releases/tag/v1.0.0) - `v1.0.0` (7 months ago)
@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: A 26-year-old glibc bug that gives you root without a password
-URL: https://wakefield.co/research/glibc-local-privilege-escalation
+Title: NIST – Cryptographic Algorithm Transitions
+URL: https://csrc.nist.gov/projects/crypto-transitions
 Published: 1 day ago
 
-Title: Ask HN: Best short but information dense books?
-URL: https://news.ycombinator.com/item?id=51109767
+Title: Ladybird is now available for Windows
+URL: https://ladybird.org/posts/windows-alpha/
 Published: 1 day ago
 
-Title: Happy 17th Birthday to Krebsonsecurity.com
-URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/
+Title: How LLMs work, an intuitive and visual guide
+URL: https://www.jonathanlhuang.com/llms/
 Published: 1 day ago
 
-Title: Unauthorized exfiltration from a testing environment
-URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+Title: Vegetables are now half as nutritious than 60 years ago
+URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html
 Published: 1 day ago
 
-Title: Japan engineer behind QR code drew inspiration from Go board games with father
-URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c
-Published: 1 day ago
+Title: Computer, Please
+URL: https://computerplease.dev/
+Published: today
 
 ```
 <br/>

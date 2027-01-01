@@ -110,7 +110,7 @@
 - [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo/releases/tag/v10.2.0) - `v10.2.0` (2 weeks ago)
 - [apache/iggy](https://github.com/apache/iggy/releases/tag/server-0.10.0) - `server-0.10.0` (1 month ago)
 - [dajneem23/docker-sbx-templates-deepseek](https://github.com/dajneem23/docker-sbx-templates-deepseek/releases/tag/v1) - `v1` (4 months ago)
-- [dajneem23/deepseek-mac](https://github.com/dajneem23/deepseek-mac/releases/tag/v1.0.0) - `v1.0.0` (7 months ago)
+- [dajneem23/deepseek-mac](https://github.com/dajneem23/deepseek-mac/releases/tag/v1.0.0) - `v1.0.0` (8 months ago)
 
 #### 🌱 My latest projects
 
@@ -199,24 +199,24 @@
 <!-- placehodler -->
 ```
 
-Title: NIST – Cryptographic Algorithm Transitions
-URL: https://csrc.nist.gov/projects/crypto-transitions
+Title: River-1-Base: 2.66T-parameter open-weight model
+URL: https://river.ai/river-1-base
 Published: 1 day ago
 
-Title: Ladybird is now available for Windows
-URL: https://ladybird.org/posts/windows-alpha/
+Title: Claude Sift Beacon Evidence
+URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence
 Published: 1 day ago
 
-Title: How LLMs work, an intuitive and visual guide
-URL: https://www.jonathanlhuang.com/llms/
+Title: Open Problems in History
+URL: https://historyproblems.com/about
 Published: 1 day ago
 
-Title: Vegetables are now half as nutritious than 60 years ago
-URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html
+Title: Tell HN: Opus 5.5 is aggressively checking licenses
+URL: https://news.ycombinator.com/item?id=51139671
 Published: 1 day ago
 
-Title: Computer, Please
-URL: https://computerplease.dev/
+Title: The $25B Eigenvector (2006) [pdf]
+URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf
 Published: today
 
 ```

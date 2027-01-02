@@ -199,25 +199,25 @@
 <!-- placehodler -->
 ```
 
-Title: River-1-Base: 2.66T-parameter open-weight model
-URL: https://river.ai/river-1-base
-Published: 1 day ago
-
-Title: Claude Sift Beacon Evidence
-URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence
-Published: 1 day ago
-
-Title: Open Problems in History
-URL: https://historyproblems.com/about
-Published: 1 day ago
-
-Title: Tell HN: Opus 5.5 is aggressively checking licenses
-URL: https://news.ycombinator.com/item?id=51139671
-Published: 1 day ago
-
-Title: The $25B Eigenvector (2006) [pdf]
-URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf
+Title: Stewart Brand has died
+URL: https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html
 Published: today
+
+Title: Ask HN: What tools are you using to avoid AI lock in?
+URL: https://news.ycombinator.com/item?id=51147014
+Published: 1 day ago
+
+Title: 2026 in LLMs: The year of tools in a loop
+URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/
+Published: today
+
+Title: TRELLIS.3
+URL: https://microsoft.github.io/TRELLIS.3/
+Published: 1 day ago
+
+Title: Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer
+URL: https://ooopsie.dev/
+Published: 1 day ago
 
 ```
 <br/>
